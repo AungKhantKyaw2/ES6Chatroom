@@ -1,0 +1,95 @@
+https://firebase.google.com
+
+Click to Go to console > Get Started>Create a new Firebase project
+Project Name = ES6 Chatroom Project
+
+Click Continue
+
+term = checked
+confirm = checked 
+Click Continue
+
+Enable Google Analytics for this project= Uncheck 
+Click Create Project > Continue > Continue
+
+-------------------------------------------------
+
+=> Register An App For Web 
+
+
+=>Conifg ApI key for  Firebase SDK Code ( Software Development Kit)
+Click "Project overview" > Project settings >General > click "web icon"  
+
+    Register app > App nickname = chatroomapp
+                Also set up Firebase Hosting for this app = Unchecked
+                click "Register App  > clicl "Continue to console"
+
+
+----------------------------------------------
+
+=>Get Firebase SDK Code ( Software Development Kit)
+    Click "Project overview" > Project settings >General >your app > CDN  > you can see your app codes  
+
+  <script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/12.3.0/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyC_MbFFAnrfHhaUI95NoBr3ZmWslReCyL4",
+    authDomain: "my-es6-2-project.firebaseapp.com",
+    projectId: "my-es6-2-project",
+    storageBucket: "my-es6-2-project.firebasestorage.app",
+    messagingSenderId: "449768085897",
+    appId: "1:449768085897:web:b5340b87da0bbe8c7d2958"
+  };  
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+
+
+
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  const firebaseConfig = {
+    apiKey: "AIzaSyCt_MfT8LNwBWG4DwMckM26VN__zo7dd6A",
+    authDomain: "my-first-project-c1dc4.firebaseapp.com",
+    projectId: "my-first-project-c1dc4",
+    storageBucket: "my-first-project-c1dc4.firebasestorage.app",
+    messagingSenderId: "708377443205",
+    appId: "1:708377443205:web:2a8afa74178a3c27d4a2ec"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+</script>
+
+
+----------------------------------------------
+
+ => Create Database
+
+    Build > Firestore Database > Create Database > 
+      (i) Select editon > Standard edition > click "Next"
+      (ii) Database ID & location
+              Database ID = (default)
+              Location asia-southeast1 (Singapore) >click "Next"
+      (iii) Configure > Start in production mode > click "Create"
+
+
+ =>Error for writing (PERMISSION_DENIED)
+    Build > Firestore Database > Rules , allow read, write : if true; > "Publish"
+
+
+
+
+
+----------------------------------------------
